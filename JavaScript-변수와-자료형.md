@@ -9,3 +9,6 @@
 > const : 값의 변경이 불가능하다.
 - 호이스팅
 var 선언문이나 function 선언문 등을 해당 스코프의 선두로 옮긴 것처럼 동작하는 특성을 말한다.
+
+# 참고
+https://velog.io/@bathingape/JavaScript-var-let-const-%EC%B0%A8%EC%9D%B4%EC%A0%90
